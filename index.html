@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hora do Remedinho — esboço das telas</title>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E4EBF4;color:#0B2A5B;font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+header{padding:28px 20px 0;text-align:center}
+header h1{margin:0;font-size:30px}
+header p{margin:6px 0 0;color:#44546F}
+.telas{display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:28px 16px 48px}
+.tela h2{font-size:18px;margin:0 0 10px;text-align:center}
+.moldura{width:390px;max-width:100%;overflow:hidden;border-radius:28px;box-shadow:0 8px 30px rgba(11,42,91,.25);background:#F3F7FC}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.15}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header><h1>HORA DO REMÉDINHO</h1><p>Esboço das telas — dados de exemplo</p></header>
+<main class="telas">
+<section class="tela"><h2>1. Tela inicial</h2><div class="moldura">
+<div style="height:844px;width:390px;box-sizing:border-box;background:#F3F7FC;font-family:Atkinson Hyperlegible,system-ui,sans-serif;color:#0B2A5B;display:flex;flex-direction:column;position:relative">
+<div style="padding:30px 22px 0;display:flex;justify-content:space-between;align-items:flex-start">
+<div><h1 style="margin:0;font-size:40px;line-height:1;font-weight:700;color:#0B2A5B">HORA DO<br>REMÉDINHO</h1>
+<p style="margin:8px 0 0;font-size:15px;color:#44546F">Seus horários, sempre em dia</p></div>
+<svg viewBox="0 0 64 64" width="56" height="56" role="img" aria-label="Logo LP: cápsula, comprimido e caixa de remédio formando as letras L e P"><defs><clipPath id="capM"><rect x="12" y="4" width="15" height="50" rx="7.5"></rect></clipPath></defs><g clip-path="url(#capM)"><rect x="12" y="4" width="15" height="27" fill="#0B2A5B"></rect><rect x="12" y="31" width="15" height="23" fill="#5BA4E0"></rect></g><rect x="12" y="47" width="42" height="11" rx="3.5" fill="#0B2A5B"></rect><line x1="33" y1="50" x2="33" y2="55" stroke="#F3F7FC" stroke-width="1.5" stroke-linecap="round"></line><circle cx="38" cy="20" r="13" fill="#5BA4E0" stroke="#F3F7FC" stroke-width="2.5"></circle><line x1="29" y1="20" x2="47" y2="20" stroke="#0B2A5B" stroke-width="2" stroke-linecap="round"></line></svg>
+</div>
+<div style="margin:22px 22px 0;background:#fff;border:2px solid #0B2A5B;border-radius:20px;padding:18px">
+<div style="font-size:15px;color:#44546F">Próxima dose</div>
+<div style="font-size:46px;font-weight:700;line-height:1.1">14:00</div>
+<div style="font-size:18px;font-weight:700">Losartana 50 mg</div>
+<div style="font-size:15px;color:#44546F">1 comprimido · a cada 8 horas</div>
+<div style="display:flex;align-items:center;gap:12px;margin-top:14px">
+<div style="background:#0B2A5B;color:#fff;border-radius:14px;padding:8px 16px;text-align:center"><div style="font-size:12px;letter-spacing:1px">RESTAM</div><div style="font-size:34px;font-weight:700;line-height:1">41</div></div>
+<div style="font-size:15px">doses para o período</div>
+</div></div>
+<div style="margin:18px 22px 0;font-size:17px;font-weight:700">Hoje</div>
+<div style="margin:8px 22px 0;display:flex;flex-direction:column;gap:8px">
+<div style="background:#fff;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;font-size:15px"><span><b>06:00</b> Losartana 50 mg</span><span style="color:#1B6B3A;font-weight:700">Tomada</span></div>
+<div style="background:#fff;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;font-size:15px"><span><b>20:00</b> Metformina 850 mg</span><span style="color:#44546F">Pendente</span></div>
+</div>
+<div style="margin:18px 22px 0;background:#fff;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center">
+<span style="font-size:15px;font-weight:700">Avaliação do app</span>
+<span style="font-size:22px;color:#B45309">★★★★☆ <span style="font-size:14px;color:#44546F">[nota] de 5</span></span></div>
+<p style="margin:10px 22px 0;font-size:12px;color:#44546F">Dados de exemplo.</p>
+<nav style="position:absolute;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid #C9D6E6;padding:8px 8px 14px">
+<button style="flex:1;min-height:48px;border:0;background:#E1EBF7;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Início</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Medicamentos</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Consultas</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Perfil</button>
+</nav>
+</div>
+</div></section>
+<section class="tela"><h2>2. Cadastro do medicamento</h2><div class="moldura">
+<div style="height:1240px;width:390px;box-sizing:border-box;background:#F3F7FC;font-family:Atkinson Hyperlegible,system-ui,sans-serif;color:#0B2A5B;display:flex;flex-direction:column;position:relative">
+<div style="padding:26px 22px 0"><h1 style="margin:0;font-size:28px">Medicamento</h1></div>
+<div style="margin:14px 22px 0;background:#B71C1C;color:#FFD600;text-align:center;font-size:11px;font-weight:700;line-height:1.35;padding:8px 12px;border-radius:8px">Este aplicativo é uma ferramenta de controle e NÃO SUBSTITUI as orientações médicas do profissional</div>
+<div style="padding:0 22px">
+<label for="p" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Paciente</label><input id="p" value="Maria Souza" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B">
+<label for="m" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Nome do medicamento</label><input id="m" value="Losartana 50 mg" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B">
+<span style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Periodicidade</span>
+<div style="display:flex;gap:8px">
+<button style="flex:1;min-height:46px;border:0;border-radius:10px;background:#0B2A5B;color:#fff;font:700 14px inherit">Intervalo de horas</button>
+<button style="flex:1;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;background:#fff;color:#0B2A5B;font:700 14px inherit">Manhã, tarde e noite</button></div>
+<div style="display:flex;gap:10px"><div style="flex:1"><label for="h" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">De quantas em quantas horas?</label><input id="h" value="8" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B"></div>
+<div style="flex:1"><label for="c" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Comprimidos por vez</label><input id="c" value="1" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B"></div></div>
+<span style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Uso contínuo?</span>
+<div style="display:flex;gap:8px">
+<button style="flex:1;min-height:46px;border:0;border-radius:10px;background:#0B2A5B;color:#fff;font:700 15px inherit">SIM</button>
+<button style="flex:1;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;background:#fff;color:#0B2A5B;font:700 15px inherit">NÃO</button></div>
+<label for="q" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Comprimidos disponíveis para 30 dias</label><input id="q" value="90" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B">
+<div style="margin-top:12px;border:1.5px dashed #8FA3C0;border-radius:10px;padding:10px 12px;font-size:13px;color:#44546F">Se escolher NÃO: abre “Por quanto tempo será utilizado?”, “Tempo de uso” e “Quantidade disponível para o tratamento”.</div>
+<div style="display:flex;gap:10px"><div style="flex:1"><label for="i" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Período inicial</label><input id="i" value="01/12/2026" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B"></div>
+<div style="flex:1"><label for="f" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Período final</label><input id="f" value="—" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B"></div></div>
+<label for="hi" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Hora inicial dos controles</label><input id="hi" value="06:00" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B">
+<div style="margin-top:14px;background:#fff;border-radius:12px;padding:12px;font-size:15px"><b>Restam:</b> 90 comprimidos para o período</div>
+<p style="margin:14px 0 0;font:8pt Arial,sans-serif;color:#000">* Para bem desfrutar das facilidades deste aplicativo, altere as informações cadastrais da aba “Periodicidade” a cada novo período</p>
+<div style="display:flex;gap:8px;margin-top:12px">
+<button style="flex:2;min-height:48px;border:0;border-radius:12px;background:#0B2A5B;color:#fff;font:700 16px inherit">Salvar</button>
+<button style="flex:1;min-height:48px;border:1.5px solid #0B2A5B;border-radius:12px;background:#fff;color:#0B2A5B;font:700 15px inherit">Alterar</button>
+<button style="flex:1;min-height:48px;border:1.5px solid #B71C1C;border-radius:12px;background:#fff;color:#B71C1C;font:700 15px inherit">Excluir</button></div>
+</div>
+<nav style="position:absolute;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid #C9D6E6;padding:8px 8px 14px">
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Início</button>
+<button style="flex:1;min-height:48px;border:0;background:#E1EBF7;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Medicamentos</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Consultas</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Perfil</button>
+</nav>
+</div>
+</div></section>
+<section class="tela"><h2>3. Alarme</h2><div class="moldura">
+<div style="height:844px;width:390px;box-sizing:border-box;background:#F3F7FC;font-family:Atkinson Hyperlegible,system-ui,sans-serif;color:#0B2A5B;display:flex;flex-direction:column;position:relative;background:#0B2A5B;color:#fff;align-items:center;text-align:center;padding:0 24px;box-sizing:border-box">
+<div style="margin-top:70px;font-size:16px;opacity:.85">Hora do remédio · 14:00</div>
+<div style="margin-top:26px;font-size:46px;font-weight:700;line-height:1.05;color:#FFD600;animation:pisca 1s infinite">Losartana<br>50 mg</div>
+<div style="margin-top:14px;font-size:20px">Tomar 1 comprimido</div>
+<div style="margin-top:34px;background:#fff;color:#0B2A5B;border-radius:20px;padding:16px 28px"><div style="font-size:14px;letter-spacing:1px;font-weight:700">RESTAM</div><div style="font-size:64px;font-weight:700;line-height:1">41</div><div style="font-size:15px">doses para o período</div></div>
+<div style="margin-top:22px;background:#FFD600;color:#3B2B00;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700">COMPRIMIDO / PÍLULA NECESSITARÁ DE REPOSIÇÃO EM BREVE</div>
+<div style="display:flex;flex-direction:column;gap:10px;width:100%;margin-top:26px">
+<button style="min-height:56px;border:0;border-radius:14px;background:#fff;color:#0B2A5B;font:700 20px inherit">Tomei</button>
+<div style="display:flex;gap:10px"><button style="flex:1;min-height:50px;border:2px solid #fff;border-radius:14px;background:transparent;color:#fff;font:700 15px inherit">Adiar 10 min</button>
+<button style="flex:1;min-height:50px;border:2px solid #fff;border-radius:14px;background:transparent;color:#fff;font:700 15px inherit">Não tomei</button></div></div>
+</div>
+</div></section>
+<section class="tela"><h2>4. Consultas</h2><div class="moldura">
+<div style="height:844px;width:390px;box-sizing:border-box;background:#F3F7FC;font-family:Atkinson Hyperlegible,system-ui,sans-serif;color:#0B2A5B;display:flex;flex-direction:column;position:relative">
+<div style="padding:26px 22px 0"><h1 style="margin:0;font-size:28px">Consultas</h1></div>
+<div style="padding:0 22px">
+<div style="display:flex;gap:8px;margin-top:14px">
+<button style="flex:1;min-height:46px;border:0;border-radius:10px;background:#0B2A5B;color:#fff;font:700 14px inherit">Por paciente</button>
+<button style="flex:1;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;background:#fff;color:#0B2A5B;font:700 14px inherit">Por medicamento</button></div>
+<label for="n" style="font-size:14px;font-weight:700;margin:14px 0 4px;display:block">Nome ou letra inicial</label><input id="n" value="M" style="width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #8FA3C0;border-radius:10px;padding:0 12px;font:16px inherit;background:#fff;color:#0B2A5B">
+<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><button style="min-width:36px;min-height:36px;border:1.5px solid #8FA3C0;border-radius:8px;background:#fff;color:#0B2A5B;font:700 14px inherit;background:#0B2A5B;color:#fff">M</button><button style="min-width:36px;min-height:36px;border:1.5px solid #8FA3C0;border-radius:8px;background:#fff;color:#0B2A5B;font:700 14px inherit">A</button><button style="min-width:36px;min-height:36px;border:1.5px solid #8FA3C0;border-radius:8px;background:#fff;color:#0B2A5B;font:700 14px inherit">J</button><button style="min-width:36px;min-height:36px;border:1.5px solid #8FA3C0;border-radius:8px;background:#fff;color:#0B2A5B;font:700 14px inherit">R</button><button style="min-width:36px;min-height:36px;border:1.5px solid #8FA3C0;border-radius:8px;background:#fff;color:#0B2A5B;font:700 14px inherit">…</button></div>
+<div style="margin-top:16px;overflow-x:auto;border-radius:10px;background:#fff"><table style="width:100%;border-collapse:collapse;min-width:330px">
+<thead><tr><th style="text-align:left;padding:8px 6px;font-size:12px;background:#0B2A5B;color:#fff">Medicamento</th><th style="text-align:left;padding:8px 6px;font-size:12px;background:#0B2A5B;color:#fff">Periodicidade</th><th style="text-align:left;padding:8px 6px;font-size:12px;background:#0B2A5B;color:#fff">Uso</th><th style="text-align:left;padding:8px 6px;font-size:12px;background:#0B2A5B;color:#fff">Prazo final</th></tr></thead>
+<tbody>
+<tr><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">Losartana 50 mg</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">8 em 8 h</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">UC</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">UC</td></tr>
+<tr><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">Amoxicilina 500 mg</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">8 em 8 h</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">7 dias</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">08/12/2026</td></tr>
+<tr><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">Metformina 850 mg</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">Manhã/tarde/noite</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">UC</td><td style="padding:9px 6px;font-size:13px;border-bottom:1px solid #D6E0EE">UC</td></tr>
+</tbody></table></div>
+<p style="margin:10px 0 0;font-size:12px;color:#44546F">UC = uso contínuo. Por medicamento: mostra pacientes, como é ministrado e data final. Dados de exemplo.</p>
+</div>
+<nav style="position:absolute;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid #C9D6E6;padding:8px 8px 14px">
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Início</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Medicamentos</button>
+<button style="flex:1;min-height:48px;border:0;background:#E1EBF7;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Consultas</button>
+<button style="flex:1;min-height:48px;border:0;background:#fff;color:#0B2A5B;font:700 13px inherit;border-radius:12px">Perfil</button>
+</nav>
+</div>
+</div></section>
+</main>
+</body>
+</html>
